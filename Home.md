@@ -8,4 +8,4 @@ Somos un equipo de desarrolladores que están cursando la Tecnicatura en Desarro
 - [Pasos de instalación] (https://github.com/ISPC-WEB-2025/CodeLab/wiki/Pasos-de-instalaci%C3%B3n)
 - [Nuestras Ceremonias Scrum] esto va?
 - [Documentación](Documentación) 
-- [Integrantes del Equipo y Roles](Integrantes-del-equipo-y-roles)
+- [Integrantes del equipo y roles](Integrantes-del-equipo-y-roles)
