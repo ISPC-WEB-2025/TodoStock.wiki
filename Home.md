@@ -1,5 +1,14 @@
-📦 TodoStock - Sistema de Gestión de Inventario
-Este es el repositorio del proyecto grupal para la materia. El sistema permite la gestión de productos, categorías y stock de una fábrica de productos de aluminio.
+# ¡Bienvenidxs a la wiki de CodeLab! 
+
+Somos un equipo de desarrolladores que están cursando la Tecnicatura en Desarrollo Web y Aplicaciones Móviles en el ISPC. Actualmente estamos trabajando en la app 📦 TodoStock, un sistema de gestión de inventario que permite la gestión del stock de productos, proveedores y sucursales stock de distintos tipos de empresas.
+
+## En esta wiki iremos dejando registro de: 
+
+- [DEPLOY] poner link
+- [Pasos de instalación] poner link
+- [Nuestras Ceremonias Scrum]esto va?
+- [Documentación](Documentación) 
+- [Integrantes del Equipo y Roles](Integrantes-del-Equipo-y-Roles)
 
 🚀 Configuración del Backend (Django)
 Para que el servidor funcione en tu computadora local, seguí estos pasos:
