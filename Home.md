@@ -5,7 +5,7 @@ Somos un equipo de desarrolladores que están cursando la Tecnicatura en Desarro
 ## En esta wiki iremos dejando registro de: 
 
 - [DEPLOY] poner link
-- [Pasos de instalación] [(https://github.com/ISPC-WEB-2025/CodeLab/wiki/Pasos-de-instalaci%C3%B3n)]
+- [Pasos de instalación](https://github.com/ISPC-WEB-2025/CodeLab/wiki/Pasos-de-instalaci%C3%B3n)
 - [Nuestras Ceremonias Scrum] esto va?
 - [Documentación](Documentación) 
 - [Integrantes del equipo y roles](Integrantes-del-equipo-y-roles)
