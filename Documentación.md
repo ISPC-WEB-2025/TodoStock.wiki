@@ -1,4 +1,4 @@
-## Planilla de Historias de Usuario
+# Planilla de Historias de Usuario
 [Enlace la Planilla]
 
 # Frontend
