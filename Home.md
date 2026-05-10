@@ -6,6 +6,6 @@ Somos un equipo de desarrolladores que están cursando la Tecnicatura en Desarro
 
 - [DEPLOY] poner link
 - [Pasos de instalación](https://github.com/ISPC-WEB-2025/CodeLab/wiki/Pasos-de-instalaci%C3%B3n)
-- [Nuestras Ceremonias Scrum] esto va?
+- [Nuestras Ceremonias Scrum](https://github.com/ISPC-WEB-2025/CodeLab/wiki/Ceremonias-de-Scrum)
 - [Documentación](Documentación) 
 - [Integrantes del equipo y roles](Integrantes-del-equipo-y-roles)
