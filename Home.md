@@ -1,11 +1,12 @@
-# ¡Bienvenidxs a la wiki de CodeLab! 
+# ¡Bienvenidxs a la wiki de CodeLab
 
-Somos un equipo de desarrolladores que están cursando la Tecnicatura en Desarrollo Web y Aplicaciones Móviles en el ISPC. Actualmente estamos trabajando en la app 📦 TodoStock, un sistema de gestión de inventario que permite la gestión del stock de productos, proveedores y sucursales stock de distintos tipos de empresas.
+Somos un equipo de desarrolladores cursando la Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales en el ISPC. Estamos trabajando en **TodoStock**, un sistema de gestión de inventario para productos, proveedores y sucursales.
 
-## En esta wiki iremos dejando registro de: 
+## Tabla de contenidos
 
-- [DEPLOY] poner link
-- [Pasos de instalación](https://github.com/ISPC-WEB-2025/CodeLab/wiki/Pasos-de-instalaci%C3%B3n)
-- [Nuestras Ceremonias Scrum](https://github.com/ISPC-WEB-2025/CodeLab/wiki/Ceremonias-de-Scrum)
-- [Documentación](Documentación) 
-- [Integrantes del equipo y roles](Integrantes-del-equipo-y-roles)
+| Sección | Descripción |
+|---|---|
+| [Pasos de instalación](Pasos-de-instalación) | Cómo configurar y ejecutar el proyecto localmente |
+| [Ceremonias de Scrum](Ceremonias-de-Scrum) | Registro de ceremonias del equipo |
+| [Documentación](Documentación) | DER, modelo relacional e historias de usuario |
+| [Integrantes del equipo y roles](Integrantes-del-equipo-y-roles) | Quiénes somos y qué hace cada uno |
