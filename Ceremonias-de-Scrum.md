@@ -65,7 +65,7 @@
 **9 de mayo:**
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
-|---|---|---|---|
+|Miguel Flores| Revisón de PRs de Aylén | Correcciones en la BD, arranqué con el backend. |Ninguno|
 | | | | |
 | | | | |
 | | | | |
@@ -73,7 +73,7 @@
 **10 de mayo:**
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
-|---|---|---|---|
+| Miguel Flores| Aprobé PRs de Aylén. Correcciones en la base de datos (UNIQUE KEY, cambios en script SQL). Implementar modelos y endpoints del backend. | Continuar backend y arrancar frontend. | Ninguno |
 | | | | |
 | | | | |
 | | | | |
@@ -84,7 +84,7 @@
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Corregí el diagrama DER y Modelo Relacional según devoluciones del profesor en clases. Reemplacé los diagramas corregidos en el código, en la wiki y en el drive del grupo. Integré el DER y el Modelo Relacional al documento final del proyecto. Reemplacé emoticones por íconos SVG en la home y ajusté styles.css para adecuar los tamaños. Corregí detalles pequeños en textos de temp-users.service.ts y register.component.ts. | Revisar pendientes del sprint y preparar material para la entrega.| No.|
-| | | | |
+| Miguel Flores | Backend completo: modelos Sucursal, Proveedor y StockSucursal, serializers, ViewSets y rutas. Frontend: layout del dashboard con sidebar, ruteo anidado, tabla dinámica de stock con interpolación, navegación desde landing, media queries. Actualización del README. | Soporte al equipo, conexión al backend, detalles finales. | Ninguno |
 | | | | |
 ---
 
