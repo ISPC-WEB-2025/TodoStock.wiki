@@ -1,4 +1,4 @@
-# ¡Bienvenidxs a la wiki de CodeLab
+# ¡Bienvenidos a la wiki de CodeLab!
 
 Somos un equipo de desarrolladores cursando la Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales en el ISPC. Estamos trabajando en **TodoStock**, un sistema de gestión de inventario para productos, proveedores y sucursales.
 
