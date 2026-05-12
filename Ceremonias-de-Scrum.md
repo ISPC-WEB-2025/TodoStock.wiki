@@ -22,7 +22,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-|Aylén Bartolino Luna|Arranqué con el proyecto: revisé los requerimientos y empecé a analizar las entidades del sistema para diseñar el DER. |Continuar con el diseño del Diagrama Entidad-Relación (DER).|No.|
+|Aylén Bartolino Luna| Inicié con los primeros pasos del sprint: revisé los requerimientos y empecé a analizar las entidades del sistema para diseñar el DER. | Continuar con el diseño del Diagrama Entidad-Relación (DER).|No.|
 | | | | |
 | | | | |
 | | | | |
@@ -32,7 +32,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| Aylén Bartolino Luna | Avancé con el diseño del DER, definiendo entidades, atributos y relaciones principales. | Terminar el DER y elaborar el Modelo Relacional, revisando coherencia entre ambos diagramas. | No.|
+| Aylén Bartolino Luna | Avancé con el diseño del DER, definiendo entidades, atributos y relaciones principales. | Terminar el DER y elaborar el Modelo Relacional, revisando coherencia entre ambos diagramas. Discutir con mis compañeros cosas que haya que corregir.| No.|
 | | | | |
 | | | | |
 ---
@@ -41,7 +41,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| Aylén Bartolino Luna | Terminé el DER y el Modelo Relacional. Los subí al repositorio en la carpeta Docs/Diagrams/. Creé el script SQL de la base de datos con las tablas, claves foráneas y datos de prueba. Implementé las clases Producto y Categoria en models.py y los serializers ProductoSerializer y CategoriaSerializer en serializers.py. | Implementar los endpoints CRUD para Producto y Categoria y configurar las rutas de la API. | No. |
+| Aylén Bartolino Luna | Terminé la primera versión del DER y el Modelo Relacional. Los subí al repositorio en la carpeta Docs/Diagrams/. Creé el script SQL de la base de datos con las tablas, claves foráneas y datos de prueba. Implementé las clases Producto y Categoria en models.py y los serializers ProductoSerializer y CategoriaSerializer en serializers.py. | Implementar los endpoints CRUD para Producto y Categoria y configurar las rutas de la API. | No. |
 | | | | |
 | | | | |
 ---
@@ -57,7 +57,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| Aylén Bartolino Luna | Creé la estructura base del proyecto Angular con las carpetas models, services, components y routing, y configuré el sistema de ruteo centralizado. Subí el DER y el Modelo Relacional a la carpeta Docs/Diagrams/ del repositorio. | Crear la Wiki del repositorio en GitHub con las páginas de Home, pasos de instalación, ceremonias Scrum e integrantes del equipo. | No.|
+| Aylén Bartolino Luna | Creé la estructura base del proyecto Angular con las carpetas models, services, components y routing, y configuré el sistema de ruteo centralizado.| Crear la Wiki del repositorio en GitHub con las páginas de Home, pasos de instalación, documentación, ceremonias Scrum e integrantes del equipo. Subir el DER y el Modelo Relacional a la wiki.| No.|
 | | | | |
 | | | | |
 ---
@@ -83,7 +83,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| Aylén Bartolino Luna | Creé la Wiki con las páginas de Home, instalación, ceremonias Scrum e integrantes. Reemplacé los diagramas con versiones corregidas. Integré el DER y el Modelo Relacional al documento final del proyecto. Reemplacé emoticones por íconos SVG en la home, ajusté styles.css, corregí textos en inglés en temp-users.service.ts y register.component.ts, y eliminé imágenes PNG que no se iban a usar. | Revisar pendientes del sprint y preparar material para la entrega.| No.|
+| Aylén Bartolino Luna | Corregí el diagrama DER y Modelo Relacional según devoluciones del profesor en clases. Reemplacé los diagramas corregidos en el código, en la wiki y en el drive del grupo. Integré el DER y el Modelo Relacional al documento final del proyecto. Reemplacé emoticones por íconos SVG en la home y ajusté styles.css para adecuar los tamaños. Corregí detalles pequeños en textos de temp-users.service.ts y register.component.ts. | Revisar pendientes del sprint y preparar material para la entrega.| No.|
 | | | | |
 | | | | |
 ---
