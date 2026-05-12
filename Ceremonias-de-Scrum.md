@@ -66,7 +66,7 @@
 |---|---|---|---|
 | Miguel Flores | Aprobé PRs de Aylén. Correcciones en la base de datos (UNIQUE KEY, cambios en script SQL). | Continuar backend y arrancar frontend. | Ninguno. |
 | Pedro González | Creé la app `vendedor` con modelos y serializer. | Implementar la view y las rutas del endpoint GET `/api/vendedor/productos/` y pushear la rama. | No. |
-| Candelaria Jazmín Barjollo| Continué con el formulario, trabajé en el binding con ngModel y en cargar las categorías desde el backend. | Seguir con el componente, conectar los campos al modelo y vincular el servicio. | No |
+| Candelaria Jazmín Barjollo| Continué con el formulario y trabajé en cargar las categorías desde el backend. | Seguir con el componente, conectar los campos al modelo y vincular el servicio. | No |
 ---
 
 **11 de mayo:**
