@@ -18,17 +18,6 @@
 
 ## Daily Scrum
 
-> Copiar y pegar esta plantilla por cada daily realizada.
-
-**Fecha:**
-
-| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
-|---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
-
----
 **4 de mayo:**
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
@@ -43,7 +32,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| | | | |
+| Aylén Bartolino Luna | Avancé con el diseño del DER, definiendo entidades, atributos y relaciones principales. | Terminar el DER y elaborar el Modelo Relacional, revisando coherencia entre ambos diagramas. | No.|
 | | | | |
 | | | | |
 ---
@@ -52,7 +41,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| | | | |
+| Aylén Bartolino Luna | Terminé el DER y el Modelo Relacional. Los subí al repositorio en la carpeta Docs/Diagrams/. Creé el script SQL de la base de datos con las tablas, claves foráneas y datos de prueba. Implementé las clases Producto y Categoria en models.py y los serializers ProductoSerializer y CategoriaSerializer en serializers.py. | Implementar los endpoints CRUD para Producto y Categoria y configurar las rutas de la API. | No. |
 | | | | |
 | | | | |
 ---
@@ -60,7 +49,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| | | | |
+| Aylén Bartolino Luna | Implementé los endpoints CRUD completos para Producto y Categoria y configuré sus rutas en la API REST.  | Armar la estructura base del proyecto Angular: carpetas de models, services, components y routing. Configurar el sistema de ruteo centralizado. | No.|
 | | | | |
 | | | | |
 ---
@@ -68,7 +57,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| | | | |
+| Aylén Bartolino Luna | Creé la estructura base del proyecto Angular con las carpetas models, services, components y routing, y configuré el sistema de ruteo centralizado. Subí el DER y el Modelo Relacional a la carpeta Docs/Diagrams/ del repositorio. | Crear la Wiki del repositorio en GitHub con las páginas de Home, pasos de instalación, ceremonias Scrum e integrantes del equipo. | No.|
 | | | | |
 | | | | |
 ---
@@ -94,7 +83,7 @@
 
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| | | | |
+| Aylén Bartolino Luna | Creé la Wiki con las páginas de Home, instalación, ceremonias Scrum e integrantes. Reemplacé los diagramas con versiones corregidas. Integré el DER y el Modelo Relacional al documento final del proyecto. Reemplacé emoticones por íconos SVG en la home, ajusté styles.css, corregí textos en inglés en temp-users.service.ts y register.component.ts, y eliminé imágenes PNG que no se iban a usar. | Revisar pendientes del sprint y preparar material para la entrega.| No.|
 | | | | |
 | | | | |
 ---
