@@ -4,17 +4,46 @@
 
 | Campo | Detalle |
 |---|---|
-| Fecha | |
-| Duración | |
-| Participantes | |
+| **Fecha** | 4.5.26 |
+| **Duración** | 2 hs |
+| **Participantes** | Virginia García, Miguel Angel Flores Meehan, Aylen Carolina Bartolino Luna, Candelaria Jazmin Barjollo, Tomás Agustin Huespe, Pedro Gonzalez. |
 
 **Objetivo del sprint:**
+Establecer la base técnica y funcional de **TodoStock**, logrando la persistencia de datos inicial, la estructura del frontend en Angular y la implementación del núcleo de gestión de productos e inicio de sesión para asegurar un MVP operativo.
 
 **Historias de usuario seleccionadas:**
+*   **US-01:** Registro de productos - Prioridad: **Must** - Estimación: 5 pts.
+*   **US-02:** Gestión de Stock - Prioridad: **Must** - Estimación: 3 pts.
+*   **US-04:** Inicio de sesión - Prioridad: **Must** - Estimación: 3 pts.
 
 **Tareas asignadas:**
 
----
+###  Virginia García
+*   **Backend:** Implementar los endpoints de "Update" y "Delete" para la gestión del inventario.
+*   **Frontend:** Estructurar el esqueleto del Dashboard de Administrador (barra de navegación lateral, contenedores principales) y el ruteo interno de esa sección.
+*   **Documentación:** Ajustar y refinar los Requerimientos Funcionales (RF) y No Funcionales (RNF) en el documento modelo.
+
+### Aylén Bartolino Luna
+*   **Backend:** Desarrollo de endpoints de Producto y Categoría, y modelado de la BD.
+*   **Frontend:** Configurar ruteo centralizado en Angular y maquetar vistas estáticas (HOME y Quiénes Somos).
+*   **Documentación:** Integrar el DER y el Modelo Relacional al proyecto final.
+
+### Candelaria Barjollo
+*   **Backend:** Desarrollar los serializadores para el modelo proveedor.
+*   **Frontend:** Crear componente y HTML para la vista de "Alta de Producto", conectándolo con los endpoints.
+
+###  Miguel Angel Flores Meehan
+*   **Backend:** Crear endpoints "GET" detallados de stock y proveedores para el administrador.
+*   **Frontend:** Implementar tablas dinámicas en el Dashboard del Admin con botones para editar/eliminar.
+*   **Documentación:** Crear la Home de la Wiki en Markdown y la página destinada a ceremonias Scrum.
+
+### Pedro Gonzalez
+*   **Backend:** Crear el endpoint de consulta "GET" optimizado para el perfil vendedor.
+*   **Frontend:** Armar el Dashboard del Vendedor (enfoque en búsqueda y visualización rápida mediante interpolación).
+
+### Tomas Huespe
+*   **Backend:** Implementar serializadores restantes y asegurar la correcta gestión de códigos HTTP (200, 201, 204, 400, 404).
+*   **Frontend:** Desarrollar el Formulario Reactivo para el Inicio de Sesión.
 
 ## Daily Scrum
 
@@ -95,13 +124,17 @@
 
 | Campo | Detalle |
 |---|---|
-| Fecha | |
-| Duración | |
-| Participantes | |
+| Fecha | 12 de mayo de 2026 |
+| Duración | 2 horas |
+| Participantes | Virginia García, Miguel Flores, Candelaria Barjollo, Aylén Bartolino Luna, Pedro González, Tomás Huespe |
 
 **Funcionalidades presentadas:**
+- Dashboard del administrador: gestión de stock con operaciones de consulta, edición y eliminación, indicador visual de stock bajo y contador de registros.
+- Dashboard del vendedor: vista diferenciada según rol de usuario.
+- Registro e inicio de sesión: formulario de autenticación con validaciones.
 
 **Feedback recibido:**
+- Pendiente de recibir por parte del docente al momento de la entrega. Se incorporará en el inicio del Sprint 2.
 
 ---
 
@@ -109,12 +142,21 @@
 
 | Campo | Detalle |
 |---|---|
-| Fecha | |
-| Duración | |
-| Participantes | |
+| Fecha | 12 de mayo de 2026 |
+| Duración | 30 minutos |
+| Participantes | Virginia García, Miguel Flores, Candelaria Barjollo, Aylén Bartolino Luna, Pedro González, Tomás Huespe |
 
 **¿Qué salió bien?**
+- La comunicación entre integrantes fue fluida y constante durante todo el sprint.
+- Los mensajes de commit fueron descriptivos y permitieron entender los cambios sin necesidad de revisar el código completo.
+- La división de tareas por ramas `feature/` funcionó correctamente y permitió trabajar en paralelo sin bloquearse mutuamente.
+- Los problemas técnicos (como la configuración de CORS) se resolvieron de forma colaborativa y rápida.
 
 **¿Qué se puede mejorar?**
+- El tablero de tareas y los issues en GitHub no se actualizaron en tiempo real durante el sprint; se completaron de forma retroactiva al final.
+- La sincronización de horarios entre integrantes generó algunas demoras en la revisión de Pull Requests.
 
 **¿Qué haremos diferente en el próximo sprint?**
+- Traer siempre los últimos cambios de `develop` antes de comenzar a trabajar en la rama propia (`git pull origin develop`) para evitar conflictos al momento de mergear.
+- Actualizar el tablero de issues y el board en el momento en que se inicia o completa cada tarea, no al final del sprint.
+- Establecer un tiempo máximo de 24 horas para revisar y aprobar Pull Requests entre integrantes.
