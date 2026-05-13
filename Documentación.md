@@ -1,18 +1,40 @@
-# Planilla de Historias de Usuario
-[Enlace la Planilla]
+# Historias de Usuario
+US-01 Registro de productos - Prioridad: Must - Estimación: 5 pts
+Como administrador, quiero dar de alta un producto ingresando su nombre, descripción, precio, código y stock inicial, para que quede disponible en el sistema de gestión de inventario.
+
+US-02 Consulta de stock por vendedor- Prioridad: Must - Estimación: 3 pts
+Como vendedor, quiero consultar el stock disponible de un producto buscándolo por nombre o código, para informar al cliente si hay unidades disponibles antes de cerrar una venta
+
+US-03 Actualización de stock- Prioridad: Must - Estimación: 5 pts
+Como vendedor, quiero registrar una entrada o salida de mercadería en un producto existente, para mantener el inventario actualizado tras cada operación.
+
+US-04 Inicio de sesión- Prioridad: Must - Estimación: 3 pts
+Como usuario registrado (administrador o vendedor), quiero iniciar sesión con mi usuario y contraseña, para acceder únicamente a las funciones habilitadas para mi rol.
+
+US-05 Eliminación de producto- Prioridad: Must- Estimación: 2 pts
+Como administrador, quiero eliminar un producto del catálogo, para mantener el inventario libre de productos obsoletos o incorrectamente cargados.
 
 # Frontend
 ## Estructura de menú
+_Home - Quienes somos - Contacto_
 
 ## Estructura de carpetas del Frontend
+<img width="258" height="619" alt="image" src="https://github.com/user-attachments/assets/f3654c4a-8afd-4f75-afa8-ea6a26a5b9da" />
 
 # Backend
 ## Planificación de la app
-
+## 🛠️ Planificación de Módulos 
+| Módulo | Funcionalidad en TodoStock |
+| :--- | :--- |
+| **🧍‍♀️ Usuarios y Roles** | Gestión de permisos diferenciados entre **Administradores** (gestión total) y **Vendedores/Operadores** (registro de movimientos). |
+| **📦 Gestión de Productos** | Catálogo centralizado con carga de nombre, código, precio y stock inicial, reemplazando las planillas físicas. |
+| **🔄 Movimientos de Stock** | Registro en tiempo real de entradas y salidas de mercadería, asegurando trazabilidad total. |
+| **🏬 Gestión de Sucursales** | Control de inventario distribuido, permitiendo consultar stock en diferentes depósitos o puntos de venta. |
+| **📜 Historial y Auditoría** | Registro histórico de transacciones (quién, cuándo y cuánto) para eliminar la confusión del personal. |
+| **🔔 Alertas de Reposición** | Notificaciones automáticas cuando un producto alcanza su umbral mínimo para evitar faltantes. |
+| **🤝 Gestión de Proveedores** | Directorio de proveedores asociados a productos para agilizar las órdenes de compra. |
 ## Diagrama DER
 <img width="1196" height="912" alt="DER TodoStock-corregido" src="https://github.com/user-attachments/assets/93d83458-31ec-4d4f-8e15-462c709fb121" />
-
-
 
 ## Modelo relacional (lógico)
 <img width="1097" height="1192" alt="TodoStock-Modelo relacional (lógico)" src="https://github.com/user-attachments/assets/5e2a06f7-4f77-413c-8e4b-f3ec40010924" />
