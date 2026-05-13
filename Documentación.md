@@ -1,5 +1,6 @@
 # Historias de Usuario
 US-01 Registro de productos - Prioridad: Must - Estimación: 5 pts
+
 Como administrador, quiero dar de alta un producto ingresando su nombre, descripción, precio, código y stock inicial, para que quede disponible en el sistema de gestión de inventario.
 
 US-02 Consulta de stock por vendedor- Prioridad: Must - Estimación: 3 pts
