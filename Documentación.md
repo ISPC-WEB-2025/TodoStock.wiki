@@ -1,27 +1,27 @@
 # Historias de Usuario
-US-01 Registro de productos - Prioridad: Must - Estimación: 5 pts
+**US-01 Registro de productos** - Prioridad: Must - Estimación: 5 pts
 
 Como administrador, quiero dar de alta un producto ingresando su nombre, descripción, precio, código y stock inicial, para que quede disponible en el sistema de gestión de inventario.
 
-US-02 Consulta de stock por vendedor- Prioridad: Must - Estimación: 3 pts
+**US-02 Consulta de stock por vendedor**- Prioridad: Must - Estimación: 3 pts
 
 Como vendedor, quiero consultar el stock disponible de un producto buscándolo por nombre o código, para informar al cliente si hay unidades disponibles antes de cerrar una venta
 
-US-03 Actualización de stock- Prioridad: Must - Estimación: 5 pts
+**US-03 Actualización de stock**- Prioridad: Must - Estimación: 5 pts
 
 Como vendedor, quiero registrar una entrada o salida de mercadería en un producto existente, para mantener el inventario actualizado tras cada operación.
 
-US-04 Inicio de sesión- Prioridad: Must - Estimación: 3 pts
+**US-04 Inicio de sesión**- Prioridad: Must - Estimación: 3 pts
 
 Como usuario registrado (administrador o vendedor), quiero iniciar sesión con mi usuario y contraseña, para acceder únicamente a las funciones habilitadas para mi rol.
 
-US-05 Eliminación de producto- Prioridad: Must- Estimación: 2 pts
+**US-05 Eliminación de producto**- Prioridad: Must- Estimación: 2 pts
 
 Como administrador, quiero eliminar un producto del catálogo, para mantener el inventario libre de productos obsoletos o incorrectamente cargados.
 
-US-06 Registro/gestión de usuarios - Prioridad: Must - Estimación: 5 pts
+**US-06 Registro/gestión de usuarios** - Prioridad: Must - Estimación: 5 pts
 
-Como administrador, **quiero (...), para (...).**
+Como administrador, ### **quiero (...), para (...).**
 
 # Frontend
 ## Estructura de menú
