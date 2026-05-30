@@ -53,6 +53,8 @@ _Home - Quienes somos - Contacto_
 
 ## Diagrama de clases
 
+```mermaid
+
 classDiagram
     class Categoria {
         - int id_cat
@@ -140,3 +142,5 @@ classDiagram
     Movimiento "*" -- "1" Sucursal : ocurre_en
     Movimiento "*" -- "0..1" Proveedor : origina
     Movimiento "*" -- "1" Usuario : registra
+
+```
