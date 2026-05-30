@@ -44,3 +44,5 @@ _Home - Quienes somos - Contacto_
 ## Modelo relacional (lógico)
 <img width="1127" height="1432" alt="TodoStock-Modelo relacional (lógico)-corregido" src="https://github.com/user-attachments/assets/b3c13647-b1e7-4231-a350-500442f7e02c" />
 
+## Diagrama de clases
+
