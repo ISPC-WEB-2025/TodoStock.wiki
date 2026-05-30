@@ -39,7 +39,7 @@ _Home - Quienes somos - Contacto_
 | **🔔 Alertas de Reposición** | Notificaciones automáticas cuando un producto alcanza su umbral mínimo para evitar faltantes. |
 | **🤝 Gestión de Proveedores** | Directorio de proveedores asociados a productos para agilizar las órdenes de compra. |
 ## Diagrama DER
-<img width="1195" height="1001" alt="TodoStock-DER-2" src="https://github.com/user-attachments/assets/9bef525c-1bd4-44be-ab48-d4bf3a4f44de" />
+<img width="1196" height="1002" alt="TodoStock-DER-corregido" src="https://github.com/user-attachments/assets/e6662e5c-88a2-4cf2-b072-27536404fcca" />
 
 ## Modelo relacional (lógico)
 <img width="1097" height="1192" alt="TodoStock-Modelo relacional (lógico)" src="https://github.com/user-attachments/assets/5e2a06f7-4f77-413c-8e4b-f3ec40010924" />
