@@ -42,5 +42,5 @@ _Home - Quienes somos - Contacto_
 <img width="1196" height="1002" alt="TodoStock-DER-corregido" src="https://github.com/user-attachments/assets/e6662e5c-88a2-4cf2-b072-27536404fcca" />
 
 ## Modelo relacional (lógico)
-<img width="1097" height="1192" alt="TodoStock-Modelo relacional (lógico)" src="https://github.com/user-attachments/assets/5e2a06f7-4f77-413c-8e4b-f3ec40010924" />
+<img width="1127" height="1432" alt="TodoStock-Modelo relacional (lógico)-corregido" src="https://github.com/user-attachments/assets/b3c13647-b1e7-4231-a350-500442f7e02c" />
 
