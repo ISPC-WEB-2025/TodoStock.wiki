@@ -19,6 +19,10 @@ US-05 Eliminación de producto- Prioridad: Must- Estimación: 2 pts
 
 Como administrador, quiero eliminar un producto del catálogo, para mantener el inventario libre de productos obsoletos o incorrectamente cargados.
 
+US-06 Registro/gestión de usuarios - Prioridad: Must - Estimación: 5 pts
+
+Como administrador, **quiero (...), para (...).**
+
 # Frontend
 ## Estructura de menú
 _Home - Quienes somos - Contacto_
