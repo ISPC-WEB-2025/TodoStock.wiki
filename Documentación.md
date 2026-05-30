@@ -42,11 +42,14 @@ _Home - Quienes somos - Contacto_
 | **📜 Historial y Auditoría** | Registro histórico de transacciones (quién, cuándo y cuánto) para eliminar la confusión del personal. |
 | **🔔 Alertas de Reposición** | Notificaciones automáticas cuando un producto alcanza su umbral mínimo para evitar faltantes. |
 | **🤝 Gestión de Proveedores** | Directorio de proveedores asociados a productos para agilizar las órdenes de compra. |
+
 ## Diagrama DER
 <img width="1196" height="1002" alt="TodoStock-DER-corregido" src="https://github.com/user-attachments/assets/e6662e5c-88a2-4cf2-b072-27536404fcca" />
 
+
 ## Modelo relacional (lógico)
 <img width="1127" height="1432" alt="TodoStock-Modelo relacional (lógico)-corregido" src="https://github.com/user-attachments/assets/b3c13647-b1e7-4231-a350-500442f7e02c" />
+
 
 ## Diagrama de clases
 
