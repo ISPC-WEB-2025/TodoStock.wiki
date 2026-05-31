@@ -21,7 +21,7 @@ Como administrador, quiero eliminar un producto del catálogo, para mantener el 
 
 **US-06 Registro/gestión de usuarios** - Prioridad: Must - Estimación: 5 pts
 
-Como administrador, ### **quiero (...), para (...).**
+Como administrador del sistema, quiero dar de alta, editar, visualizar y eliminar usuarios (asignándoles rol de administrador o vendedor), para centralizar el control de acceso a la plataforma y garantizar que cada persona opere con los permisos adecuados.
 
 # Frontend
 ## Estructura de menú
