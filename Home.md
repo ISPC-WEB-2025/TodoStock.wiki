@@ -3,6 +3,7 @@
 Somos un equipo de desarrolladores cursando la Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales en el ISPC. Estamos trabajando en **TodoStock**, un sistema de gestión de inventario para productos, proveedores y sucursales.
 
 [DEPLOY DEL PROYECTO](https://ispc-web-2025.github.io/CodeLab/)
+[DOCUMENTACIÓN](https://ispc-web-2025.github.io/CodeLab/)
 
 ## Tabla de contenidos
 
