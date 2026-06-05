@@ -4,7 +4,7 @@ Somos un equipo de desarrolladores cursando la Tecnicatura Superior en Desarroll
 
 [DEPLOY DEL PROYECTO](https://ispc-web-2025.github.io/CodeLab/)
 
-[DOCUMENTACIÓN](https://ispc-web-2025.github.io/CodeLab/)
+[DOCUMENTACIÓN](https://docs.google.com/document/d/11g5a4gmSw_i4Y0h9PLbxh_UF-FstBkbWhs-P08Whans/edit?usp=sharing)
 
 ## Tabla de contenidos
 
