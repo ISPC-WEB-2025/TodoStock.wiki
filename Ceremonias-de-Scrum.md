@@ -1,4 +1,4 @@
-# Ceremonias de Scrum
+# Ceremonias de Scrum - Sprint 1
 
 ## Sprint Planning
 
@@ -169,3 +169,49 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 - Traer siempre los últimos cambios de `develop` antes de comenzar a trabajar en la rama propia (`git pull origin develop`) para evitar conflictos al momento de mergear.
 - Actualizar el tablero de issues y el board en el momento en que se inicia o completa cada tarea, no al final del sprint.
 - Establecer un tiempo máximo de 24 horas para revisar y aprobar Pull Requests entre integrantes.
+
+# Ceremonias de Scrum - Sprint 2
+
+## Sprint Planning
+
+## Daily Scrum
+
+**29 de junio:**
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
+|---|---|---|---|
+| Aylén Bartolino Luna | . | . | . |
+
+**30 de junio:**
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
+|---|---|---|---|
+| Aylén Bartolino Luna | . | . | . |
+
+**31 de junio:**
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
+|---|---|---|---|
+| Aylén Bartolino Luna | . | . | . |
+
+**1 de julio:**
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
+|---|---|---|---|
+| Aylén Bartolino Luna | . | . | . |
+
+**2 de julio:**
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
+|---|---|---|---|
+| Aylén Bartolino Luna | . | . | . |
+
+**3 de julio:**
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
+|---|---|---|---|
+| Aylén Bartolino Luna | . | . | . |
+
+**4 de julio:**
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
+|---|---|---|---|
+| Aylén Bartolino Luna | . | . | . |
+
+**5 de julio:**
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
+|---|---|---|---|
+| Aylén Bartolino Luna | . | . | . |
