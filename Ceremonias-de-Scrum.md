@@ -184,17 +184,17 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 **30 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| Aylén Bartolino Luna | . | . | . |
+| Aylén Bartolino Luna | Participé de la reunión de meet con el equipo.| Crearé el proyecto de github project para el sprint actual, redactaré las tasks e issues. Dividiré las tareas equitativamente con mis compañeros. | No. |
 
 **31 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| Aylén Bartolino Luna | . | . | . |
+| Aylén Bartolino Luna | Preparé el backlog del proyecto de github, dividí las tareas del sprint y las asigné. Creé la historia de usuario 6 que nos había faltado en el sprint anterior. Modifiqué los diagramas DER y Relacional para agregar la entidad Usuario (con sus correspondientes relaciones) y corregir algunos errores identificados. Subí los nuevos diagramas a la documentación del código en la rama develop (desde rama docs/diagramas-aylen), al drive del equipo y a la wiki. | Haré el diagrama de clases. | No. |
 
 **1 de julio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| Aylén Bartolino Luna | . | . | . |
+| Aylén Bartolino Luna | Hice el diagrama de clases con mermaid. Lo subí a la documentación del código (rama docs/diagramas-aylen --> rama develop), al drive del equipo y a la wiki. Definí la clase Movimiento dentro de la aplicación Inventario. Actualicé el serializer de Producto. Se implementó un validador a nivel modelo para que ataje los precios negativos. Actualicé la clase Usuario ((usuarios/[models.py](http://models.py/)). Comencé a trabajar con la TK48 (Backend): configuración en Django REST Framework para emitir tokens en el endpoint de login. | Continuaré con la Tk48 y empezaré con la TK56 y 50. | No. |
 
 **2 de julio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
