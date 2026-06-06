@@ -182,52 +182,68 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 | Aylén Bartolino Luna | . | . | . |
 | Tomás Agustín Huespe | . | Trabajé en actualizar Angular de la versión 19 a la 21, e hice el PR. Candelaria testeó mi rama y no encontró ningún problema. Mañana haré el merge a develop.
  | No. |
+| Miguel Flores | . | Iniciaré la migración del proyecto a Angular 21. Actualizaré las dependencias y verificaré compatibilidad con el backend. | No. |
+| Virginia Garcia | . | Participaré de la planificación del sprint. Revisaré las tasks asignadas y comenzaré con la configuración del entorno para Angular 21. | No. |
 
 **29 de mayo:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | . | . | . |
 | Tomás Agustín Huespe | Actualice el proyecto a Angular 21 | Haré el merge a develop. Los cambios están listos para que mis compañeros empiecen a trabajar | No. |
+| Miguel Flores | Inicié la migración a Angular 21 (#98). Actualicé las dependencias del proyecto y verifiqué la compatibilidad con el backend. | Continuaré con la migración, resolviendo conflictos de dependencias y probando los componentes existentes. | No. |
+| Virginia Garcia | Participé de la reunión de planificación del sprint. Revisé las tasks asignadas para el sprint. | Comenzaré a trabajar en las tasks asignadas. Revisaré el estado actual del frontend y backend. | No. |
 
 **30 de mayo:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Participé de la reunión de meet con el equipo.| Crearé el proyecto de github project para el sprint actual, redactaré las tasks e issues. Dividiré las tareas equitativamente con mis compañeros. | No. |
-| Tomás Agustín Huespe | Hice el merge a develop de mis cambios | Vi que había un archivo package-lock.json de más así que cree un PR para removerlo y también lo agregue al .gitignore. Esto hizo también que se borrara del repositorio en la nube y por ende también del local al hacer git pull. No hay gran lío ya que simplemente se regenera re-instalando las librerías de npm con `npm install`.
- | No. |
+| Tomás Agustín Huespe | Hice el merge a develop de mis cambios | Vi que había un archivo package-lock.json de más así que cree un PR para removerlo y también lo agregue al .gitignore. Esto hizo también que se borrara del repositorio en la nube y por ende también del local al hacer git pull. No hay gran lío ya que simplemente se regenera re-instalando las librerías de npm con `npm install`. | No. |
+| Miguel Flores | Continué con la migración a Angular 21. Revisé y actualicé los componentes afectados por los cambios de versión. | Agregaré validaciones en ProductoSerializer para campos obligatorios y código único. | No. |
+| Virginia Garcia | Revisé el código existente y el estado de las tasks del sprint. Me puse al tanto del avance del equipo. | Comenzaré con el desarrollo de las funcionalidades asignadas para el sprint. | No. |
 
 **31 de mayo:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Preparé el backlog del proyecto de github, dividí las tareas del sprint y las asigné. Creé la historia de usuario 6 que nos había faltado en el sprint anterior. Modifiqué los diagramas DER y Relacional para agregar la entidad Usuario (con sus correspondientes relaciones) y corregir algunos errores identificados. Subí los nuevos diagramas a la documentación del código en la rama develop (desde rama docs/diagramas-aylen), al drive del equipo y a la wiki. | Haré el diagrama de clases y continuaré con las tasks que tengo asignadas. | Sí. No puedo avanzar con algunas tasks hasta que el compañero asignado resuelva la TK56. |
 | Tomás Agustín Huespe | Hice un cambio menor. | Cree el documento ABP y el poster ABP pero con información placeholder. Falta completar con lo se desarrolle desde el documento ABP. | No. |
+| Miguel Flores | Implementé validaciones de campos obligatorios y código único en ProductoSerializer. Mergué el PR #171 (feature/validaciones-producto) a develop. | Revisaré los PRs pendientes del equipo y coordinaré las integraciones a develop. | No. |
+| Virginia Garcia | Revisé los PRs mergeados del sprint y me actualicé con los cambios en el proyecto. Planifiqué el desarrollo de las tasks de búsqueda y filtrado (TK37). | Comenzaré con la implementación del filtro de búsqueda en ProductoViewSet y ProductoService. | No. |
 
 **1 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Hice el diagrama de clases con mermaid. Lo subí a la documentación del código (rama docs/diagramas-aylen --> rama develop), al drive del equipo y a la wiki. Creé el modelo Movimiento, definí la clase dentro de la aplicación Inventario. Actualicé el serializer de Producto. Se implementó un validador a nivel modelo para que ataje los precios negativos. Actualicé la clase Usuario ((usuarios/[models.py](http://models.py/)). Comencé a trabajar con la TK48 (Backend): configuración en Django REST Framework para emitir tokens en el endpoint de login. Resolví una tarea (que se le había asignado originalmente a Pedro) para poder continuar: TK56 [Backend]: Configurar el modelo de Usuarios para diferenciar claramente los roles de "Administrador" y "Empleado" (ex vendedor).| Continuaré con la Tk48 y empezaré con la TK50. | No. |
 | Tomás Agustín Huespe | Cree el poster ABP. | Cree dos nuevas issues #186 y #189 para intentar finalizar la US-06 y me puse a trabajar en ella. En este mismo día fue completada la #186. | No. |
+| Miguel Flores | Revisé y mergué múltiples PRs a develop: backend de usuarios (Pedro), TK57-58-59 (Cande), endpoint POST productos (TK32), formulario reactivo de productos (TK36), frontend TK49-51 (Pedro), auth backend (TK79) y filtro de búsqueda (TK37). También refactoricé la ruta de productos. | Continuaré integrando el trabajo del equipo y comenzaré con las tasks de movimientos (TK43-44). | No. |
+| Virginia Garcia | Implementé la funcionalidad de búsqueda: agregué filtrado en ProductoViewSet (backend), actualicé ProductoService en Angular, implementé la búsqueda en ListaProductosComponent con manejo de resultados no encontrados y agregué estilos para el buscador. Resolví conflictos de merge en package.json y actualicé dependencias de Angular. Mergué el PR #188 (feature/tk37-filtro-busqueda-get) a develop. | Comenzaré con las tasks de movimientos de stock (TK43-44): serializers y vistas en backend. | No. |
 
 **2 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna |  Terminé la TK48. Hice la TK50: crear un servicio de autenticación que gestione el login, guarde el token y maneje el estado de la sesión.  | Completaré los reportes de tareas para que mis compañeros estén al tanto de mis acciones. | No. |
 | Tomás Agustín Huespe | Cree dos issues y complete una de ellas. | Finalice la issue #189. Cree la issue #192 ya que vi que el formulario de registro aún no enviaba datos al backend mediante el consumo de API REST. Esta fue otra issue ligada a la US-04. | No. |
+| Miguel Flores | Trabajé en la feature TK43-44 de movimientos: agregué el campo id_usuario a la clase Movimiento, actualicé el modelo con clave foránea y mergué el PR #194. | Continuaré con el desarrollo de movimientos en backend y frontend. | No. |
+| Virginia Garcia | Desarrollé la feature de movimientos (TK43-44): implementé MovimientoViewSet con validación de stock y manejo de transacciones, MovimientoSerializer con campos adicionales opcionales, formulario de registro de movimientos con validaciones y visualización de movimientos con manejo de estados de carga y error. Refactoricé el enrutamiento de URLs. Mergué el PR #191 a develop. | Revisaré el código junto al equipo, haré testing de los endpoints de movimientos y resolveré bugs si los hay. | No. |
 
 **3 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| Alguien | . | . | . |
 | Tomás Agustín Huespe | Finalicé una issue y cree otra. | Cree dos PR’s, uno fue para cambiar el funcionamiento del form de registro en el frontend(PR #193). El otro fue para agregar las URL de registro y la vista en el backend(PR #196) para que se pueda comunicar con la BDD y así poder crear nuevo usuario desde el frontend. Con estos dos cambios, finalice la issue #192. | No. |
+| Miguel Flores | Continué con la feature TK43-44 de movimientos. Regeneré package-lock.json para ajustarlo a las dependencias de Angular v21. Mergué el PR #195. | Seguiré con las mejoras de UX en el formulario de movimientos y el filtrado por sucursal. | No. |
+| Virginia Garcia | Realicé testing de los endpoints de movimientos implementados. Revisé el código integrado en develop y coordiné con el equipo. | Revisaré posibles mejoras en los componentes de movimientos y apoyaré al equipo con sus tasks. | No. |
 
 **4 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Me mantuve al tanto vía whatsapp con mis compañeros, pero no trabajé en el código. | Actualizar nuevos errores detectados en los diagramas. | No. |
 | Tomás Agustín Huespe | Trabajé en el form de registro y finalicé una issue. | Trabajé en la realización del documento ABP. Vi también que había páginas en las que faltaba autenticación, al mismo tiempo de que no hay feedback de si el usuario haya hecho login o no, y si lo hace y fue un usuario recién registrado se emite una alerta desde la consola “Usuario sin rol definido”. Cree dos issues al respecto para rastrear estos problemas #206 y #207. | No. |
+| Miguel Flores | Me mantuve al tanto del avance del equipo vía WhatsApp, pero no trabajé directamente en el código. | Retomaré el trabajo en la feature de movimientos: filtrado por sucursal, nombre de producto y sucursal en movimientos. | No. |
+| Virginia Garcia | Me mantuve al tanto del avance del equipo vía WhatsApp. Revisé el código integrado en develop. | Revisaré y documentaré los endpoints implementados. Apoyaré al equipo con las tasks pendientes. | No. |
 
 **5 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Actualicé los diagramas y los subí a la documentación del código, a la wiki y al drive del equipo. | Completar las dailys que me faltó registrar. | No. |
 | Tomás Agustín Huespe | Trabaje en el documento ABP y en el navbar. | Trabaje en cerrar la issue #206. Cree e hice merge del PR #209 con el añadido de que ahora también hay un espacio en donde se muestra el nombre de usuario y el botón de cerrar sesión, cuando se inicia sesión. También trabajé en finalizar el documento ABP, y de finalizar la documentación. | No. |
+| Miguel Flores | Agregué soporte de localización de Angular (polyfills y TypeScript). Reemplacé alerts nativos por toasts y modals reutilizables. Refactoricé modelos duplicados y corregí imports. Actualicé URLs del frontend con el nuevo prefijo /api/inventario/. Agregué scripts de inicialización y reseteo de base de datos (#202). Mergué los PRs #203, #204 y #205. | Completaré las dailys y reportes de tareas pendientes. | No. |
+| Virginia Garcia | Revisé el estado final del sprint, verifiqué la integración de los componentes de movimientos en develop y apoyé al equipo en la revisión de PRs. | Completaré las dailys y reportes de tareas pendientes del sprint. | No. |
