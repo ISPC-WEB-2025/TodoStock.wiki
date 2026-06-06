@@ -184,6 +184,8 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
  | No. |
 | Miguel Flores | . | Iniciaré la migración del proyecto a Angular 21. Actualizaré las dependencias y verificaré compatibilidad con el backend. | No. |
 | Virginia Garcia | . | Participaré de la planificación del sprint. Revisaré las tasks asignadas y comenzaré con la configuración del entorno para Angular 21. | No. |
+| Candelaria Barjollo | . |Reunión grupal para leer la consigna y determinar puntos de partida para comenzar a trabajar.| No. |
+
 
 **29 de mayo:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
@@ -192,6 +194,9 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 | Tomás Agustín Huespe | Actualice el proyecto a Angular 21 | Haré el merge a develop. Los cambios están listos para que mis compañeros empiecen a trabajar | No. |
 | Miguel Flores | Inicié la migración a Angular 21 (#98). Actualicé las dependencias del proyecto y verifiqué la compatibilidad con el backend. | Continuaré con la migración, resolviendo conflictos de dependencias y probando los componentes existentes. | No. |
 | Virginia Garcia | Participé de la reunión de planificación del sprint. Revisé las tasks asignadas para el sprint. | Comenzaré a trabajar en las tasks asignadas. Revisaré el estado actual del frontend y backend. | No. |
+| Candelaria Barjollo | Participé en la reunión grupal |Contrastación de la consigna brindada en la EA3 con el último trabajo entregado para determinar qué tareas nos faltan hacer. Análisis y redacción de las mismas. Compartí el resultado con el equipo de trabajo.
+| No. |
+
 
 **30 de mayo:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
@@ -200,7 +205,7 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 | Tomás Agustín Huespe | Hice el merge a develop de mis cambios | Vi que había un archivo package-lock.json de más así que cree un PR para removerlo y también lo agregue al .gitignore. Esto hizo también que se borrara del repositorio en la nube y por ende también del local al hacer git pull. No hay gran lío ya que simplemente se regenera re-instalando las librerías de npm con `npm install`. | No. |
 | Miguel Flores | Continué con la migración a Angular 21. Revisé y actualicé los componentes afectados por los cambios de versión. | Agregaré validaciones en ProductoSerializer para campos obligatorios y código único. | No. |
 | Virginia Garcia | Revisé el código existente y el estado de las tasks del sprint. Me puse al tanto del avance del equipo. | Comenzaré con el desarrollo de las funcionalidades asignadas para el sprint. | No. |
-
+| Candelaria Barjollo | Dejé el entorno local 100% funcional y actualizado. |Comenzaré con el componente de la tabla de usuarios y conectaré el GET a la API.| Me tiraba un error 401 porque faltaba mandar el token en los headers de la petición, pero ya lo sumé en el servicio.|
 **31 de mayo:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
@@ -208,7 +213,7 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 | Tomás Agustín Huespe | Hice un cambio menor. | Cree el documento ABP y el poster ABP pero con información placeholder. Falta completar con lo se desarrolle desde el documento ABP. | No. |
 | Miguel Flores | Implementé validaciones de campos obligatorios y código único en ProductoSerializer. Mergué el PR #171 (feature/validaciones-producto) a develop. | Revisaré los PRs pendientes del equipo y coordinaré las integraciones a develop. | No. |
 | Virginia Garcia | Revisé los PRs mergeados del sprint y me actualicé con los cambios en el proyecto. Planifiqué el desarrollo de las tasks de búsqueda y filtrado (TK37). | Comenzaré con la implementación del filtro de búsqueda en ProductoViewSet y ProductoService. | No. |
-
+| Candelaria Barjollo | Dejé la tabla listando los usuarios correctamente desde el back. |Armar el form de alta de usuarios con sus validaciones, la conexión del POST y agregaré modales de feedback.| No. |
 **1 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
@@ -216,7 +221,7 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 | Tomás Agustín Huespe | Cree el poster ABP. | Cree dos nuevas issues #186 y #189 para intentar finalizar la US-06 y me puse a trabajar en ella. En este mismo día fue completada la #186. | No. |
 | Miguel Flores | Revisé y mergué múltiples PRs a develop: backend de usuarios (Pedro), TK57-58-59 (Cande), endpoint POST productos (TK32), formulario reactivo de productos (TK36), frontend TK49-51 (Pedro), auth backend (TK79) y filtro de búsqueda (TK37). También refactoricé la ruta de productos. | Continuaré integrando el trabajo del equipo y comenzaré con las tasks de movimientos (TK43-44). | No. |
 | Virginia Garcia | Implementé la funcionalidad de búsqueda: agregué filtrado en ProductoViewSet (backend), actualicé ProductoService en Angular, implementé la búsqueda en ListaProductosComponent con manejo de resultados no encontrados y agregué estilos para el buscador. Resolví conflictos de merge en package.json y actualicé dependencias de Angular. Mergué el PR #188 (feature/tk37-filtro-busqueda-get) a develop. | Comenzaré con las tasks de movimientos de stock (TK43-44): serializers y vistas en backend. | No. |
-
+| Candelaria Barjollo | Terminé el alta de usuarios. |Trabajaré en la edición de usuarios.| No. |
 **2 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
@@ -224,6 +229,7 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 | Tomás Agustín Huespe | Cree dos issues y complete una de ellas. | Finalice la issue #189. Cree la issue #192 ya que vi que el formulario de registro aún no enviaba datos al backend mediante el consumo de API REST. Esta fue otra issue ligada a la US-04. | No. |
 | Miguel Flores | Trabajé en la feature TK43-44 de movimientos: agregué el campo id_usuario a la clase Movimiento, actualicé el modelo con clave foránea y mergué el PR #194. | Continuaré con el desarrollo de movimientos en backend y frontend. | No. |
 | Virginia Garcia | Desarrollé la feature de movimientos (TK43-44): implementé MovimientoViewSet con validación de stock y manejo de transacciones, MovimientoSerializer con campos adicionales opcionales, formulario de registro de movimientos con validaciones y visualización de movimientos con manejo de estados de carga y error. Refactoricé el enrutamiento de URLs. Mergué el PR #191 a develop. | Revisaré el código junto al equipo, haré testing de los endpoints de movimientos y resolveré bugs si los hay. | No. |
+| Candelaria Barjollo | Dejé el formulario de edición trayendo los datos. |Conectar el método PUT con el backend y trabajar en la función para el borrado.| El back me rebotaba la edición con error 400 por no mandar el password. Lo hice obligatorio también al editar y se solucionó.|
 
 **3 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
@@ -231,6 +237,7 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 | Tomás Agustín Huespe | Finalicé una issue y cree otra. | Cree dos PR’s, uno fue para cambiar el funcionamiento del form de registro en el frontend(PR #193). El otro fue para agregar las URL de registro y la vista en el backend(PR #196) para que se pueda comunicar con la BDD y así poder crear nuevo usuario desde el frontend. Con estos dos cambios, finalice la issue #192. | No. |
 | Miguel Flores | Continué con la feature TK43-44 de movimientos. Regeneré package-lock.json para ajustarlo a las dependencias de Angular v21. Mergué el PR #195. | Seguiré con las mejoras de UX en el formulario de movimientos y el filtrado por sucursal. | No. |
 | Virginia Garcia | Realicé testing de los endpoints de movimientos implementados. Revisé el código integrado en develop y coordiné con el equipo. | Revisaré posibles mejoras en los componentes de movimientos y apoyaré al equipo con sus tasks. | No. |
+| Candelaria Barjollo | Terminé la conexión de la edición y probé el delete. |Trabajar en la TK64 armando un modal de Bootstrap para confirmar antes de eliminar usuarios.| La API hace un borrado lógico pero no filtra inactivos en el GET.|
 
 **4 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
@@ -239,7 +246,7 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 | Tomás Agustín Huespe | Trabajé en el form de registro y finalicé una issue. | Trabajé en la realización del documento ABP. Vi también que había páginas en las que faltaba autenticación, al mismo tiempo de que no hay feedback de si el usuario haya hecho login o no, y si lo hace y fue un usuario recién registrado se emite una alerta desde la consola “Usuario sin rol definido”. Cree dos issues al respecto para rastrear estos problemas #206 y #207. | No. |
 | Miguel Flores | Me mantuve al tanto del avance del equipo vía WhatsApp, pero no trabajé directamente en el código. | Retomaré el trabajo en la feature de movimientos: filtrado por sucursal, nombre de producto y sucursal en movimientos. | No. |
 | Virginia Garcia | Me mantuve al tanto del avance del equipo vía WhatsApp. Revisé el código integrado en develop. | Revisaré y documentaré los endpoints implementados. Apoyaré al equipo con las tasks pendientes. | No. |
-
+| Candelaria Barjollo | Avancé en la finalización del CRUD. |Continuar con tareas pendientes en edición y borrado de usuarios.| No.|
 **5 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
@@ -247,3 +254,4 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 | Tomás Agustín Huespe | Trabaje en el documento ABP y en el navbar. | Trabaje en cerrar la issue #206. Cree e hice merge del PR #209 con el añadido de que ahora también hay un espacio en donde se muestra el nombre de usuario y el botón de cerrar sesión, cuando se inicia sesión. También trabajé en finalizar el documento ABP, y de finalizar la documentación. | No. |
 | Miguel Flores | Agregué soporte de localización de Angular (polyfills y TypeScript). Reemplacé alerts nativos por toasts y modals reutilizables. Refactoricé modelos duplicados y corregí imports. Actualicé URLs del frontend con el nuevo prefijo /api/inventario/. Agregué scripts de inicialización y reseteo de base de datos (#202). Mergué los PRs #203, #204 y #205. | Completaré las dailys y reportes de tareas pendientes. | No. |
 | Virginia Garcia | Revisé el estado final del sprint, verifiqué la integración de los componentes de movimientos en develop y apoyé al equipo en la revisión de PRs. | Completaré las dailys y reportes de tareas pendientes del sprint. | No. |
+| Candelaria Barjollo | Dejé el CRUD listo y funcionando. |Cerrar las TK62 y TK63 agregando diseño responsive general, la navbar hamburguesa y CSS Grid. Subir la documentación de mis dailys.| No.|
