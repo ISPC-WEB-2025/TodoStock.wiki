@@ -176,42 +176,57 @@ Establecer la base técnica y funcional de **TodoStock**, logrando la persistenc
 
 ## Daily Scrum
 
-**29 de junio:**
+**28 de mayo:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | . | . | . |
+| Tomás Agustín Huespe | . | Trabajé en actualizar Angular de la versión 19 a la 21, e hice el PR. Candelaria testeó mi rama y no encontró ningún problema. Mañana haré el merge a develop.
+ | . |
 
-**30 de junio:**
+**29 de mayo:**
+| Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
+|---|---|---|---|
+| Aylén Bartolino Luna | . | . | . |
+| Tomás Agustín Huespe | . | . | . |
+
+**30 de mayo:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Participé de la reunión de meet con el equipo.| Crearé el proyecto de github project para el sprint actual, redactaré las tasks e issues. Dividiré las tareas equitativamente con mis compañeros. | No. |
+| Tomás Agustín Huespe | . | . | . |
 
-**31 de junio:**
+**31 de mayo:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Preparé el backlog del proyecto de github, dividí las tareas del sprint y las asigné. Creé la historia de usuario 6 que nos había faltado en el sprint anterior. Modifiqué los diagramas DER y Relacional para agregar la entidad Usuario (con sus correspondientes relaciones) y corregir algunos errores identificados. Subí los nuevos diagramas a la documentación del código en la rama develop (desde rama docs/diagramas-aylen), al drive del equipo y a la wiki. | Haré el diagrama de clases y continuaré con las tasks que tengo asignadas. | Sí. No puedo avanzar con algunas tasks hasta que el compañero asignado resuelva la TK56. |
+| Tomás Agustín Huespe | . | . | . |
 
-**1 de julio:**
+**1 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
-| Aylén Bartolino Luna | Hice el diagrama de clases con mermaid. Lo subí a la documentación del código (rama docs/diagramas-aylen --> rama develop), al drive del equipo y a la wiki. Creé el modelo Movimiento, definí la clase dentro de la aplicación Inventario. Actualicé el serializer de Producto. Se implementó un validador a nivel modelo para que ataje los precios negativos. Actualicé la clase Usuario ((usuarios/[models.py](http://models.py/)). Comencé a trabajar con la TK48 (Backend): configuración en Django REST Framework para emitir tokens en el endpoint de login. Resolví una tarea (que se le había asignado originalmente a Pedro) para poder continuar: TK56 [Backend]: Configurar el modelo de Usuarios para diferenciar claramente los roles de "Administrador" y "Empleado" (ex vendedor).| Continuaré con la Tk48 y empezaré con la TK50. | No.|
+| Aylén Bartolino Luna | Hice el diagrama de clases con mermaid. Lo subí a la documentación del código (rama docs/diagramas-aylen --> rama develop), al drive del equipo y a la wiki. Creé el modelo Movimiento, definí la clase dentro de la aplicación Inventario. Actualicé el serializer de Producto. Se implementó un validador a nivel modelo para que ataje los precios negativos. Actualicé la clase Usuario ((usuarios/[models.py](http://models.py/)). Comencé a trabajar con la TK48 (Backend): configuración en Django REST Framework para emitir tokens en el endpoint de login. Resolví una tarea (que se le había asignado originalmente a Pedro) para poder continuar: TK56 [Backend]: Configurar el modelo de Usuarios para diferenciar claramente los roles de "Administrador" y "Empleado" (ex vendedor).| Continuaré con la Tk48 y empezaré con la TK50. | No. |
+| Tomás Agustín Huespe | . | . | . |
 
-**2 de julio:**
+**2 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna |  Terminé la TK48. Hice la TK50: crear un servicio de autenticación que gestione el login, guarde el token y maneje el estado de la sesión.  | Completaré los reportes de tareas para que mis compañeros estén al tanto de mis acciones. | No. |
+| Tomás Agustín Huespe | . | . | . |
 
-**3 de julio:**
+**3 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Alguien | . | . | . |
+| Tomás Agustín Huespe | . | . | . |
 
-**4 de julio:**
+**4 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Me mantuve al tanto vía whatsapp con mis compañeros, pero no trabajé en el código. | Actualizar nuevos errores detectados en los diagramas. | No. |
+| Tomás Agustín Huespe | . | . | . |
 
-**5 de julio:**
+**5 de junio:**
 | Integrante | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Tengo impedimentos? |
 |---|---|---|---|
 | Aylén Bartolino Luna | Actualicé los diagramas y los subí a la documentación del código, a la wiki y al drive del equipo. | Completar las dailys que me faltó registrar. | No. |
+| Tomás Agustín Huespe | . | . | . |
