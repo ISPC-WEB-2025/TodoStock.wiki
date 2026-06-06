@@ -1,27 +1,73 @@
 # Historias de Usuario
-**US-01 Registro de productos** - Prioridad: Must - Estimación: 5 pts
+
+## US-01 Registro de productos
+**Prioridad:** Must | **Estimación:** 5 pts
 
 Como administrador, quiero dar de alta un producto ingresando su nombre, descripción, precio, código y stock inicial, para que quede disponible en el sistema de gestión de inventario.
 
-**US-02 Consulta de stock por empleado/vendedor**- Prioridad: Must - Estimación: 3 pts
+**Criterios de aceptación**
+- Dado que el administrador está autenticado y accede al formulario de nuevo producto, cuando completa todos los campos obligatorios (nombre, descripción, precio, código y stock inicial) y confirma el alta, entonces el producto queda registrado y aparece en el listado de productos del sistema.
+- Dado que el administrador intenta dar de alta un producto, cuando deja vacío uno o más campos obligatorios y confirma el alta, entonces el sistema muestra un mensaje de error indicando qué campos son obligatorios y no registra el producto.
+- Dado que el administrador ingresa un código que ya existe en el sistema, cuando confirma el alta, entonces el sistema muestra un mensaje indicando que el código ya está en uso y no duplica el producto.
 
-Como empleado o vendedor, quiero consultar el stock disponible de un producto buscándolo por nombre o código, para informar al cliente si hay unidades disponibles antes de cerrar una venta
+---
 
-**US-03 Actualización de stock**- Prioridad: Must - Estimación: 5 pts
+## US-02 Gestión de Stock
+**Prioridad:** Must | **Estimación:** 3 pts
 
-Como empleado o vendedor, quiero registrar una entrada o salida de mercadería en un producto existente, para mantener el inventario actualizado tras cada operación.
+Como administrador, quiero gestionar el stock de productos desde el dashboard, para mantener el inventario actualizado y accesible.
 
-**US-04 Inicio de sesión**- Prioridad: Must - Estimación: 3 pts
+**Criterios de aceptación**
+- Dado que el administrador está en el dashboard, cuando navega a la sección Productos, entonces debe ver un botón o acceso claro para dar de alta un nuevo producto, que lo lleve a un formulario con los campos: nombre, descripción, precio, código y stock inicial.
+- Dado que el administrador está completando el formulario, cuando intenta guardar sin completar nombre, código o precio, entonces el sistema debe mostrar mensajes de error en rojo junto a cada campo faltante y no debe enviar el formulario al backend.
+- Dado que el administrador está en el formulario de alta, cuando hace clic en cancelar, entonces debe volver al listado de productos sin que se haya creado ningún registro en la base de datos.
 
-Como usuario registrado (administrador o empleado/vendedor), quiero iniciar sesión con mi usuario y contraseña, para acceder únicamente a las funciones habilitadas para mi rol.
+---
 
-**US-05 Eliminación de producto**- Prioridad: Must- Estimación: 2 pts
+## US-03 Actualización de stock
+**Prioridad:** Must | **Estimación:** 5 pts
+
+Como vendedor, quiero registrar una entrada o salida de mercadería en un producto existente, para mantener el inventario actualizado tras cada operación.
+
+**Criterios de aceptación**
+- Dado que el vendedor selecciona un producto y elige registrar una salida, cuando ingresa una cantidad válida (mayor a cero y menor o igual al stock disponible) y confirma, entonces el sistema descuenta la cantidad del stock y registra el movimiento con fecha y usuario.
+- Dado que el vendedor intenta registrar una salida, cuando la cantidad ingresada supera el stock disponible, entonces el sistema muestra un mensaje de error indicando stock insuficiente y no realiza el descuento.
+- Dado que el administrador registra una entrada de mercadería, cuando ingresa la cantidad recibida y confirma, entonces el sistema suma la cantidad al stock actual y registra el movimiento.
+
+---
+
+## US-04 Registro/Gestión de Usuarios
+**Prioridad:** Must | **Estimación:** 5 pts
+
+Como administrador del sistema, quiero dar de alta, editar, visualizar y eliminar usuarios (asignándoles rol de administrador o vendedor), para centralizar el control de acceso a la plataforma y garantizar que cada persona opere con los permisos adecuados.
+
+**Criterios de aceptación**
+- Dado que el administrador del sistema se encuentra en el panel administrador y selecciona la pestaña usuarios, cuando ingresa nombre, apellido, DNI, correo electrónico y selecciona rol del sistema (Administrador o Empleado) y hace clic en el botón "Guardar Usuario", entonces el sistema guarda los datos del usuario registrado y muestra una tabla con los datos registrados: Nombre, Apellido, Email, Rol y Acciones sobre el usuario correspondiente.
+
+---
+
+## US-05 Inicio de Sesión
+**Prioridad:** Must | **Estimación:** 3 pts
+
+Como usuario registrado (administrador o empleado), quiero iniciar sesión con mi usuario y contraseña, para acceder únicamente a las funciones habilitadas para mi rol.
+
+**Criterios de aceptación**
+- Dado que el usuario ingresa a la pantalla de inicio de sesión, cuando introduce usuario y contraseña correctos y confirma, entonces el sistema autentica al usuario y lo redirige al panel correspondiente a su rol.
+- Dado que el usuario intenta iniciar sesión, cuando ingresa usuario o contraseña incorrectos, entonces el sistema muestra un mensaje de credenciales inválidas y no concede acceso.
+- Dado que un usuario no autenticado intenta acceder a una URL restringida directamente, cuando el sistema detecta que no hay sesión activa, entonces redirige al usuario a la pantalla de inicio de sesión.
+
+---
+
+## US-06 Eliminación de producto
+**Prioridad:** Must | **Estimación:** 2 pts
 
 Como administrador, quiero eliminar un producto del catálogo, para mantener el inventario libre de productos obsoletos o incorrectamente cargados.
 
-**US-06 Registro/gestión de usuarios** - Prioridad: Must - Estimación: 5 pts
+**Criterios de aceptación**
+- Dado que el administrador selecciona un producto y elige eliminarlo, cuando confirma la acción en el mensaje de confirmación, entonces el producto deja de aparecer en el listado y no puede ser consultado ni seleccionado en nuevos movimientos.
+- Dado que el administrador inicia el proceso de eliminación de un producto, cuando cancela la acción en el mensaje de confirmación, entonces el sistema no realiza ningún cambio y el producto permanece en el catálogo.
 
-Como administrador del sistema, quiero dar de alta, editar, visualizar y eliminar usuarios (asignándoles rol de administrador o empleado/vendedor), para centralizar el control de acceso a la plataforma y garantizar que cada persona opere con los permisos adecuados.
+---
 
 # Frontend
 ## Estructura de menú
